@@ -25,6 +25,7 @@ To export stereo video recording from .svo file to .avi or a series of images, n
 
 This command demands three input parameters: path of file, path to save the converted file and 0/1/2/3 to determine the mode. Example:
 
-./ZED_SVO_Export "/home/anderstask1/Documents/ZED/HD720_SN15490_13-56-02.svo" 0
+./ZED_SVO_Export "/home/anderstask1/Documents/ZED/HD720_SN15490_13-56-02.svo" "/home/anderstask1/Documents/ZED/HD720_SN15490_13-56-02.avi" 0
+
 
 P.S. the export possibility is made possible by creating a 'build' folder in '/usr/local/zed/sample/svo recording/export/' and executing the cmake file with the 'make' command.
