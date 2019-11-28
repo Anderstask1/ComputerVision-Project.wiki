@@ -29,3 +29,10 @@ This command demands three input parameters: path of file, path to save the conv
 
 
 P.S. the export possibility is made possible by creating a 'build' folder in '/usr/local/zed/sample/svo recording/export/' and executing the cmake file with the 'make' command.
+
+## YOLO Object Detection
+To use YOLO on a video, navigate to '' and run the command
+
+python yolo_video.py --input <location_of_input_from_folder> --output <location_of_output_from_folder>
+
+i.e. 'python yolo_video.py --input videos/car_chase_01.mp4 --output output/car_chase_01.avi'
