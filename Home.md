@@ -19,7 +19,7 @@ i.e. './ZED\ Depth\ Viewer'
 To record a video with the ZED stereo camera and sdk, run the 'ZED Explorer' application and hit the record button. The file is saved to '/home/anderstask1/Documents/ZED/'
 
 ### Export
-To export stereo video recording from .svo file to .avi or a series of images, navigate to '/usr/local/zed/sample/svo recording/export/build' and run 
+To export stereo video recording from .svo file to .avi or a series of images, navigate to '/usr/local/zed/sample/svo\ recording/export/build/' and run 
 
 ./ZED_SVO_Export
 
