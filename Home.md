@@ -1,1 +1,1 @@
-Welcome to the wiki page. Here you can find useful info regarding execution, setup, etc. of the project.
+Welcome to the wiki page. Here you can find useful info regarding execution, setup, etc. of the project. The info is divided into different wiki-pages, which can be found below.
