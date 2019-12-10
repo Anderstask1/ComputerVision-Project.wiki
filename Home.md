@@ -31,11 +31,19 @@ This command demands three input parameters: path of file, path to save the conv
 P.S. the export possibility is made possible by creating a 'build' folder in '/usr/local/zed/sample/svo recording/export/' and executing the cmake file with the 'make' command.
 
 ## YOLO Object Detection
-To use YOLO on a video, navigate to '/home/anderstask1/Documents/Kyb/ComputerVision/ComputerVision-Project/yolo-object-detection' and run the command
+To use YOLO on a video, navigate to the project root and run the command
 
 python yolo_video.py --input <location_of_input_from_folder> --output <location_of_output_from_folder>
 
 i.e. 'python yolo_video.py --input videos/car_chase_01.mp4 --output output/car_chase_01.avi'
+
+### Repo structure
+The structure of the repository is a tree layout with 4 folders:
+
+- yolo-coco/ : The YOLOv3 object detector pre-trained (on the COCO dataset) model files. These were trained by the Darknet team.
+- images/ : This folder contains static images for testing and evaluation purposes.
+- videos/ : This directory contains the videos to be evaluated by the driver attention evaluation. The videos to be processed needs to be in MP4 format, so a conversion is needed if not so (see below).
+- output/ : Output videos that have been processed by YOLO and annotated with bounding boxes and class names can go in this folder. The videos have also been processed by DLIB face detection and annotated with 68 points placed on detected face. 
 
 ## Convert .avi to .mp4
 
